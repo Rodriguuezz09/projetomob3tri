@@ -1,0 +1,143 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Meu Portfólio - Aluno</title>
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+    <!-- Cabeçalho -->
+    <header>
+        <div class="container">
+            <div class="header-content">
+                <div class="logo">MeuPortfólio</div>
+                <button class="menu-toggle">☰</button>
+                <nav>
+                    <ul>
+                        <li><a href="#home">Início</a></li>
+                        <li><a href="#about">Sobre</a></li>
+                        <li><a href="#projects">Projetos</a></li>
+                        <li><a href="#contact">Contato</a></li>
+                    </ul>
+                </nav>
+            </div>
+        </div>
+    </header>
+
+    <!-- Seção Hero -->
+    <section class="hero" id="home">
+        <div class="container">
+            <div class="hero-content">
+                <img src="https://via.placeholder.com/150" alt="Minha foto" class="profile-img">
+                <div class="hero-text">
+                    <h1>João Silva</h1>
+                    <p>Aluno do 2º Ano - Futuro Programador</p>
+                    <button id="theme-toggle" class="theme-btn">Modo Escuro</button>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Seção Sobre -->
+    <section class="about" id="about">
+        <div class="container">
+            <h2 class="section-title">Sobre Mim</h2>
+            <div class="about-content">
+                <div class="about-text">
+                    <p>Olá! Sou estudante do segundo ano do ensino médio e apaixonado por tecnologia. Estou aprendendo programação e adoro criar projetos simples.</p>
+                    <p>Minhas matérias favoritas são Matemática e Física, e nas horas vagas gosto de jogar videogame e assistir séries.</p>
+                    
+                    <div class="interests">
+                        <div class="interest">Programação</div>
+                        <div class="interest">Matemática</div>
+                        <div class="interest">Games</div>
+                        <div class="interest">Música</div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Seção Projetos -->
+    <section class="projects" id="projects">
+        <div class="container">
+            <h2 class="section-title">Meus Projetos</h2>
+            <div class="projects-grid">
+                <div class="project-card">
+                    <div class="project-img">📱</div>
+                    <div class="project-info">
+                        <h3>App de Tarefas</h3>
+                        <p>Um aplicativo simples para organizar minhas tarefas escolares.</p>
+                        <button class="project-btn">Ver Detalhes</button>
+                    </div>
+                </div>
+                
+                <div class="project-card">
+                    <div class="project-img">🎮</div>
+                    <div class="project-info">
+                        <h3>Jogo da Memória</h3>
+                        <p>Jogo educativo criado para treinar lógica e memória.</p>
+                        <button class="project-btn">Ver Detalhes</button>
+                    </div>
+                </div>
+                
+                <div class="project-card">
+                    <div class="project-img">📊</div>
+                    <div class="project-info">
+                        <h3>Calculadora</h3>
+                        <p>Calculadora funcional para ajudar nos estudos de matemática.</p>
+                        <button class="project-btn">Ver Detalhes</button>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Seção Contato -->
+    <section class="contact" id="contact">
+        <div class="container">
+            <h2 class="section-title">Entre em Contato</h2>
+            <div class="contact-content">
+                <div class="contact-info">
+                    <h3>Vamos conversar!</h3>
+                    <p>📧 joao.silva@email.com</p>
+                    <p>📱 (11) 99999-9999</p>
+                    <p>🏠 São Paulo, SP</p>
+                </div>
+                <form class="contact-form">
+                    <div class="form-group">
+                        <label for="name">Nome:</label>
+                        <input type="text" id="name" required>
+                    </div>
+                    <div class="form-group">
+                        <label for="email">Email:</label>
+                        <input type="email" id="email" required>
+                    </div>
+                    <div class="form-group">
+                        <label for="message">Mensagem:</label>
+                        <textarea id="message" required></textarea>
+                    </div>
+                    <button type="submit" class="submit-btn">Enviar Mensagem</button>
+                </form>
+            </div>
+        </div>
+    </section>
+
+    <!-- Rodapé -->
+    <footer>
+        <div class="container">
+            <div class="footer-content">
+                <p>&copy; 2024 João Silva - Todos os direitos reservados</p>
+                <div class="social-links">
+                    <a href="#">📘</a>
+                    <a href="#">📷</a>
+                    <a href="#">🐦</a>
+                </div>
+            </div>
+        </div>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>
